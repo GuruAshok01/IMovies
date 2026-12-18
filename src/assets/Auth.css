@@ -1,0 +1,85 @@
+.auth-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  padding: 15px;
+}
+
+.auth-box {
+  width: 100%;
+  max-width: 420px;
+  background: #101c30;
+  color: white;
+  padding: 35px;
+  border-radius: 18px;
+  border: 1px solid #ff6868;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+  position: relative;
+}
+
+.auth-box h2 {
+  text-align: center;
+  color: #ff6868;
+  margin-bottom: 25px;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  border: 1px solid #52647d;
+  border-radius: 8px;
+  background: #1b2c43;
+  color: white;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.auth-box input:focus {
+  border-color: #ff6868;
+}
+
+.auth-box button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 15px;
+  background: #ff6868;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.auth-box button:hover {
+  background: #e94b58;
+}
+
+.auth-close {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  width: auto !important;
+  background: transparent !important;
+  color: white;
+  font-size: 24px;
+  margin: 0 !important;
+  padding: 5px !important;
+}
+
+.auth-message {
+  text-align: center;
+  margin-top: 12px;
+  color: #ffaaaa;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 18px;
+  color: #ddd;
+  cursor: pointer;
+}
